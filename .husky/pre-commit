@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+echo "🔍 Running ESLint..."
+npx eslint src/ --fix
+
+echo "✅ Running unit tests..."
+npx vitest run
+
+echo "✨ Pre-commit checks passed!"
