@@ -1,0 +1,30 @@
+/* =====================================================
+   DATA THEME: LIGHT
+   ===================================================== 
+*/
+
+[data-theme="light"] {
+  --color-100: #f0f0f0;
+  --color-200: #e0e0e0;
+  --color-bg-app: var(--color-100);
+  --color-surface-base: var(--color-50);
+  --color-surface-float: var(--color-100);
+  --color-surface-modal: var(--color-200);
+  --color-surface-base-inverse: var(--color-50);
+  --color-text-primary: var(--color-950);
+  --color-text-secondary: var(--color-500);
+  --color-text-inverse: var(--color-50);
+  --color-text-disabled: var(--color-300);
+  --color-text-brand-primary: var(--color-brand-500);
+
+  --color-surface-base-hover: var(--color-300);
+  --color-surface-base-active: var(--color-300);
+  --color-surface-base-selected: var(--color-300);
+  --color-surface-base-disabled: var(--color-100);
+
+  --color-surface-float-hover: var(--color-300);
+  --color-surface-float-active: var(--color-300);
+
+  --color-surface-modal-hover: var(--color-400);
+  --color-surface-modal-active: var(--color-500);
+}

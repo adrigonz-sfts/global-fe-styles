@@ -1,0 +1,14 @@
+{
+  "name": "@softour/global-fe-styles",
+  "version": "1.3.0",
+  "description": "Shared global front-end styles (tokens, fonts, resets, themes)",
+  "exports": {
+    ".": "./src/styles/index.scss"
+  },
+  "files": [
+    "src"
+  ],
+  "license": "ISC",
+  "peerDependencies": {},
+  "devDependencies": {}
+}
